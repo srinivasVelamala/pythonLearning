@@ -8,3 +8,5 @@ https://replit.com   - tool to help running the python code online.
 
 
 Next do : Prompt learning course in Gen AI.
+
+updated .... today. asdf
